@@ -1,0 +1,26 @@
+{
+  "title": "Cardiometabolic Indices and Cardiovascular Risk: Cross-Sectional Correlation Pipeline (R)",
+  "description": "Reproducible R pipeline relating AIP, TyG, TyG-BMI and CMI to estimated 10-year cardiovascular risk: Kruskal-Wallis with Dunn post hoc tests, Benjamini-Hochberg-adjusted Spearman correlations, sex-stratified bootstrap and sensitivity analysis. Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Elnemr, Islam Elsayed",
+      "orcid": "0000-0002-4415-7304"
+    }
+  ],
+  "keywords": [
+    "biostatistics",
+    "R",
+    "reproducible research",
+    "synthetic data",
+    "cross-sectional study",
+    "Spearman correlation",
+    "Dunn test",
+    "bootstrap",
+    "cardiovascular risk",
+    "type 2 diabetes",
+    "metabolic indices"
+  ]
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Cardiometabolic Indices and Cardiovascular Risk: Cross-Sectional Correlation Pipeline (R)"
+abstract: "Reproducible R pipeline relating AIP, TyG, TyG-BMI and CMI to estimated 10-year cardiovascular risk: Kruskal-Wallis with Dunn post hoc tests, Benjamini-Hochberg-adjusted Spearman correlations, sex-stratified bootstrap and sensitivity analysis."
+authors:
+  - family-names: "Elnemr"
+    given-names: "Islam Elsayed"
+    orcid: "https://orcid.org/0000-0002-4415-7304"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/IslamElnemr/cardiometabolic-risk-correlation-pipeline"
+keywords:
+  - "biostatistics"
+  - "R"
+  - "reproducible research"
+  - "synthetic data"
+  - "cross-sectional study"
+  - "Spearman correlation"
+  - "Dunn test"
+  - "bootstrap"
+  - "cardiovascular risk"
+  - "type 2 diabetes"
+  - "metabolic indices"

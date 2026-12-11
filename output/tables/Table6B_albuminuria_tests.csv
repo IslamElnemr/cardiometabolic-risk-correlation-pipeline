@@ -1,0 +1,4 @@
+"Test","Value","P_value"
+"Wilcoxon rank-sum (risk %)",14320,"0.003"
+"Rank-biserial r",0.182,""
+"Fisher (risk category x albuminuria)",NA,"0.025"

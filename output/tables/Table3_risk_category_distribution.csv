@@ -1,0 +1,5 @@
+"Category","Freq","Percent","CI_lower","CI_upper"
+"Low",3,0.8,0.2,2.2
+"Moderate",58,15,11.6,18.9
+"High",148,38.2,33.4,43.3
+"Very high",178,46,40.9,51.1
