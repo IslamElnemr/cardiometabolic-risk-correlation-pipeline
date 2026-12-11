@@ -1,5 +1,7 @@
 # Cardiometabolic Indices and Cardiovascular Risk: Cross-Sectional Correlation Pipeline (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097487.svg)](https://doi.org/10.5281/zenodo.25097487)
+
 A reproducible R workflow for a cross-sectional study that relates four lipid- and glucose-based metabolic indices (**AIP, TyG, TyG-BMI, CMI**) to a model-based **estimated 10-year cardiovascular risk** in adults with type 2 diabetes.
 
 > **Data notice:** Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.

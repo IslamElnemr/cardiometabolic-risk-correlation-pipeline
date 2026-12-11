@@ -8,6 +8,7 @@ authors:
     given-names: "Islam Elsayed"
     orcid: "https://orcid.org/0000-0002-4415-7304"
 version: "1.0.0"
+doi: "10.5281/zenodo.25097487"
 license: MIT
 repository-code: "https://github.com/IslamElnemr/cardiometabolic-risk-correlation-pipeline"
 keywords:
